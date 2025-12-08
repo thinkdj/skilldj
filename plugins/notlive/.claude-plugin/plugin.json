@@ -1,0 +1,10 @@
+{
+  "name": "notlive",
+  "version": "1.0.0",
+  "description": "Builds for a product that is not live yet: the best final design, with no backward compatibility or legacy leftovers.",
+  "author": { "name": "thinkdj", "url": "https://github.com/thinkdj" },
+  "homepage": "https://github.com/thinkdj/skilldj/tree/main/plugins/notlive",
+  "repository": "https://github.com/thinkdj/skilldj",
+  "license": "MIT",
+  "keywords": ["greenfield", "refactor", "cleanup", "legacy"]
+}
