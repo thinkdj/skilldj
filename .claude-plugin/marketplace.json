@@ -3,6 +3,7 @@
   "description": "A hand-picked mix of small, handy skills for Claude Code.",
   "owner": { "name": "thinkdj", "url": "https://github.com/thinkdj" },
   "plugins": [
-    { "name": "notlive", "source": "./plugins/notlive", "description": "Build it right, with no legacy, before launch." }
+    { "name": "notlive", "source": "./plugins/notlive", "description": "Build it right, with no legacy, before launch." },
+    { "name": "batchcommit", "source": "./plugins/batchcommit", "description": "Uncommitted work into small, logical commits." }
   ]
 }

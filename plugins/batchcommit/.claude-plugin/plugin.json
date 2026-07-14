@@ -1,0 +1,10 @@
+{
+  "name": "batchcommit",
+  "version": "1.0.0",
+  "description": "Turns a pile of uncommitted work into small, logical git commits in your repo's own style.",
+  "author": { "name": "thinkdj", "url": "https://github.com/thinkdj" },
+  "homepage": "https://github.com/thinkdj/skilldj/tree/main/plugins/batchcommit",
+  "repository": "https://github.com/thinkdj/skilldj",
+  "license": "MIT",
+  "keywords": ["git", "commit", "history", "workflow"]
+}

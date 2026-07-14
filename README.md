@@ -5,6 +5,7 @@ A hand-picked mix of small, handy skills for [Claude Code](https://code.claude.c
 | Skill | What it does |
 |---|---|
 | [`notlive`](plugins/notlive) | Builds the best final version, with no legacy, while your product has no users |
+| [`batchcommit`](plugins/batchcommit) | Turns a pile of uncommitted work into small, logical commits |
 
 ## Install
 
