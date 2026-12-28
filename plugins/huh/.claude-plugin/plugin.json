@@ -1,0 +1,10 @@
+{
+  "name": "huh",
+  "version": "1.0.0",
+  "description": "Explains what changed since you last asked, in plain language, or gives a timeline of the chat.",
+  "author": { "name": "thinkdj", "url": "https://github.com/thinkdj" },
+  "homepage": "https://github.com/thinkdj/skilldj/tree/main/plugins/huh",
+  "repository": "https://github.com/thinkdj/skilldj",
+  "license": "MIT",
+  "keywords": ["recap", "summary", "plain-language", "timeline"]
+}
